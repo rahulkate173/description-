@@ -1,0 +1,11 @@
+transformers>=5.10.1
+trl
+num2words
+torch
+torchvision
+transformers>=4.46.0
+peft
+accelerate
+Pillow
+streamlit
+python-dotenv
