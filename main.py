@@ -6,7 +6,7 @@ from PIL import Image
 import os
 from dotenv import load_dotenv
 load_dotenv()
-os.environ["HF_HOME"] = "D:/huggingface_cache"
+# os.environ["HF_HOME"] = "D:/huggingface_cache"
 HF_TOKEN = os.getenv("HF_TOKEN")
 
 # If not found in environment variables, check Streamlit secrets
